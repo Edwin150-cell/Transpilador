@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transpilador PHP a JS</title>
+</head>
+<body class="bg-dark text-light">
+  <div class="container py-4">
+    <h1 class="h3 mb-4">Transpilador PHP a JavaScript</h1>
+
+    <div id="alertaBox" class="mb-3" role="alert"></div>
+
+    <div class="row g-3">
+
+      <div class="col-12 col-lg-6">
+        <div class="card panel-php h-100">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span class="titulo-recuadro fw-bold fs-5 text-white">PHP</span>
+            <button id="btnCopiarPhp" type="button" class="btn btn-success btn-sm">
+              Copiar PHP
+            </button>
+          </div>
+          <div class="card-body p-0">
+            <textarea
+              id="phpInput"
+              class="form-control editor-area border-0 rounded-bottom"
+              spellcheck="false"
+              placeholder="Escribe tu código PHP aquí..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="card panel-js h-100">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <span class="titulo-recuadro fw-bold fs-5 text-white">JS</span>
+            <button id="btnCopiarJs" type="button" class="btn btn-success btn-sm">
+              Copiar JS
+            </button>
+          </div>
+          <div class="card-body p-0">
+            <textarea
+              id="jsOutput"
+              class="form-control editor-area border-0 rounded-bottom"
+              readonly
+              spellcheck="false"
+              placeholder="Aquí aparecerá el código JS..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex flex-wrap gap-2 justify-content-center mt-4">
+      <button id="btnConvertir" type="button" class="btn btn-primary px-4">
+        Convertir a JS
+      </button>
+      <button id="btnLimpiar" type="button" class="btn btn-danger px-4">
+        Limpiar
+      </button>
+    </div>
+  </div>
+</body>
+</html>
